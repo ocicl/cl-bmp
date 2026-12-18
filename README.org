@@ -4,6 +4,6 @@ A library for dealing with Windows bitmaps (BMP, DIB, ICO, CUR)
 
 |---------+--------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/cl-bmp.git |
-| commit  | 357fc6a                                    |
+| commit  | e0703c5                                    |
 | systems | cl-bmp                                     |
 |---------+--------------------------------------------| 
